@@ -7,7 +7,4 @@
 
 #### Connect
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-
 * **Location:** Abu Dhabi, United Arab Emirates
-
--->
