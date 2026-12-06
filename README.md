@@ -4,6 +4,8 @@
 
 #### Featured Project
 * **[Airline Commercial & Revenue Intelligence Pipeline](https://github.com)** — End-to-end Python, SQL, and BI governance pipeline monitoring Load Factor, RASK, CASK, RASK–CASK Spread (+0.75¢ benchmark), and operating margin risk.
+* **[DXB AeroSchedule Engine](https://github.com)** — End-to-end Airline Passenger & Cargo Schedules Planning, Rotation Optimization, IATA 80/20 Slot Governance & SSIM Chapter 7 Suite ([Launch Live Dashboard](https://github.io)).
+
 
 #### Connect
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
