@@ -7,7 +7,8 @@
 
 * **[DXB AeroSchedule Engine](https://github.com)** — End-to-end Airline Passenger & Cargo Schedules Planning, Rotation Optimization, IATA 80/20 Slot Governance & SSIM Chapter 7 Suite ([Launch Live Dashboard](https://github.io)).
 
-* **[AeroPulse Aviation CX & IRROPS Recovery Hub](https://github.com)** — End-to-end hub-and-spoke Customer Experience & A/B experimentation data product (299,862 records) built on GCP BigQuery, Python, Statistical SQL, and Power BI ([Launch Live Dashboard](https://github.io)).
+* <b><a href="https:&#47;&#47;github&#46;com&#47;AM-Aerolyze&#47;AeroPulse-aviation-cx-bi-hub">AeroPulse Aviation CX &amp; IRROPS Recovery Hub</a></b> — End-to-end hub-and-spoke Customer Experience &amp; A/B experimentation data product (299,862 records) built on GCP BigQuery, Python, Statistical SQL, and Power BI (<a href="https:&#47;&#47;am-aerolyze&#46;github&#46;io&#47;AeroPulse-aviation-cx-bi-hub&#47;">Launch Live Dashboard</a>).
+
 
 
 #### Connect
