@@ -9,6 +9,7 @@
 
 * <b><a href="https:&#47;&#47;github&#46;com&#47;AM-Aerolyze&#47;AeroPulse-aviation-cx-bi-hub">AeroPulse Aviation CX &amp; IRROPS Recovery Hub</a></b> — End-to-end hub-and-spoke Customer Experience &amp; A/B experimentation data product (299,862 records) built on GCP BigQuery, Python, Statistical SQL, and Power BI (<a href="https:&#47;&#47;am-aerolyze&#46;github&#46;io&#47;AeroPulse-aviation-cx-bi-hub&#47;">Launch Live Dashboard</a>).
 
+* **[AetherOptima Network Intelligence Suite](https://github.com)** — Enterprise Python, SQLite, and Power BI hub network optimization & constrained fleet assignment suite modeling 30 AUH routes, 7 aircraft types (`A380-800` to `A321neo LR`), 3-cabin (`F/J/Y`) spill, QSI S-curve share, and IATA `S27`/`W27` capacity scenarios (`+$348.55M` / `+8.0%` profit uplift) ([Launch Live Dashboard](https://github.io)).
 
 
 #### Connect
