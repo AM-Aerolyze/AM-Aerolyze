@@ -11,6 +11,8 @@
 
 * **[AetherOptima Network Intelligence Suite](https://github.com)** — Enterprise Python, SQLite, and Power BI hub network optimization & constrained fleet assignment suite modeling 30 AUH routes, 7 aircraft types (`A380-800` to `A321neo LR`), 3-cabin (`F/J/Y`) spill, QSI S-curve share, and IATA `S27`/`W27` capacity scenarios (`+$348.55M` / `+8.0%` profit uplift) ([Launch Live Dashboard](https://github.io)).
 
+* [Amadeus Vector Pulse — Etihad Airways & Amadeus UAE Territory Intelligence](https://github.com) — End-to-end UAE travel distribution & GDS commercial intelligence suite covering 2,000 agencies (`97.91M` annual segments, `645` Platinum Acquisition targets, `AED 356.68M` projected value lift) built with Python propensity scoring, SQLite, Power BI, and a 3-tab Excel ROI Simulator (`966.9%` Year-1 ROI) ([Launch Live Dashboard](https://github.io)).
+
 
 #### Connect
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
