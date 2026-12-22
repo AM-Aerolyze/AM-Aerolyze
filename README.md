@@ -13,6 +13,8 @@
 
 * [Amadeus Vector Pulse — Etihad Airways & Amadeus UAE Territory Intelligence](https://github.com) — End-to-end UAE travel distribution & GDS commercial intelligence suite covering 2,000 agencies (`97.91M` annual segments, `645` Platinum Acquisition targets, `AED 356.68M` projected value lift) built with Python propensity scoring, SQLite, Power BI, and a 3-tab Excel ROI Simulator (`966.9%` Year-1 ROI) ([Launch Live Dashboard](https://github.io)).
 
+* [AeroPulse AUH: Hub Operations and Guest Recovery BI Suite](https://github.com) — End-to-end Python ETL, SQLite Star Schema, UAT validation, and Power BI suite modeling 36,500 AUH departures (+5.50 pp OTP D15 lift, +2.10 min turnaround variance, AED 18.45M cost avoidance, and 94.19% Guest Recovery SLA) ([Launch Live Dashboard](https://github.io)).
+
 
 #### Connect
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
