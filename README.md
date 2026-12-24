@@ -15,6 +15,8 @@
 
 * [AeroPulse AUH: Hub Operations and Guest Recovery BI Suite](https://github.com) — End-to-end Python ETL, SQLite Star Schema, UAT validation, and Power BI suite modeling 36,500 AUH departures (+5.50 pp OTP D15 lift, +2.10 min turnaround variance, AED 18.45M cost avoidance, and 94.19% Guest Recovery SLA) ([Launch Live Dashboard](https://github.io)).
 
+* [AeroCargo YieldPulse RM Suite](https://github.com) — End-to-end Python, SQL, and Power BI air cargo revenue management and capacity steering suite modeling 10 AUH hub routes (`1,800` flight legs, `49,846` AWBs) across B777F freighter and passenger belly-hold capacity, OBPL prioritization (`69.93%` high-yield mix), live overbooking calibration (`94.16%` load factor, `5.98%` spoilage, `1.41%` offload rate, `$351.64M` gross revenue, `$314.40M` net contribution), and road feeder SLAs ([Launch Live Dashboard](https://github.io)).
+
 
 #### Connect
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
